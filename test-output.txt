@@ -1,0 +1,12 @@
+test_can_borrow_below_limit (test_loans.BorrowingTests.test_can_borrow_below_limit) ... ok
+test_cannot_borrow_at_limit (test_loans.BorrowingTests.test_cannot_borrow_at_limit) ... ok
+test_negative_loans_raise_value_error (test_loans.BorrowingTests.test_negative_loans_raise_value_error) ... ok
+test_due_date_is_fourteen_days_after_borrowing (test_loans.DueDateTests.test_due_date_is_fourteen_days_after_borrowing) ... ok
+test_late_return (test_loans.LateReturnTests.test_late_return) ... ok
+test_on_time_return (test_loans.LateReturnTests.test_on_time_return) ... ok
+test_leading_the_is_ignored (test_loans.ShelfCodeTests.test_leading_the_is_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
